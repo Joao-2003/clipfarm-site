@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GreatClips ClipFarm — Desktop Short-Form Publishing Tool</title>
+  <style>
+    :root { --bg:#0d1117; --card:#161b22; --text:#e6edf3; --muted:#9da7b3; --accent:#f8c424; --border:#30363d; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    .wrap { max-width: 820px; margin: 0 auto; padding: 48px 24px; }
+    .badge { display:inline-block; background:#21262d; color:var(--accent); border:1px solid var(--border); padding:4px 12px; border-radius:999px; font-size:13px; font-weight:600; }
+    h1 { font-size: 36px; margin: 16px 0 12px; }
+    p { color: var(--muted); font-size: 16px; }
+    .grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap:16px; margin:32px 0; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:20px; }
+    .card h3 { margin:0 0 8px; color:var(--text); font-size:17px; }
+    .card p { margin:0; font-size:14px; }
+    .links { display:flex; gap:16px; flex-wrap:wrap; margin-top:32px; padding-top:24px; border-top:1px solid var(--border); }
+    a { color: var(--accent); text-decoration:none; font-weight:600; }
+    a:hover { text-decoration:underline; }
+    footer { margin-top:40px; font-size:13px; color:var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <span class="badge">Desktop Creator Utility</span>
+    <h1>GreatClips ClipFarm</h1>
+    <p>GreatClips ClipFarm is a local Windows desktop application for creators and authorized clipping partners to transcribe long-form videos locally, render vertical 9:16 captioned clips, preview metadata, and publish videos to their own connected social media accounts via official platform APIs.</p>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Local Transcription &amp; Editing</h3>
+        <p>All video processing, speech-to-text caption generation, and 9:16 vertical rendering run locally on the user's desktop computer.</p>
+      </div>
+      <div class="card">
+        <h3>Creator-Controlled Publishing</h3>
+        <p>Connect your TikTok account via official TikTok Login Kit OAuth, preview clips, set titles, choose privacy settings, and publish using the official Content Posting API.</p>
+      </div>
+      <div class="card">
+        <h3>Privacy First</h3>
+        <p>OAuth tokens and media files stay strictly on the user's local device. We do not operate cloud servers that collect or resell user data.</p>
+      </div>
+    </div>
+
+    <div class="links">
+      <a href="./terms.html">Terms of Service</a>
+      <a href="./privacy.html">Privacy Policy</a>
+      <a href="mailto:great.clips.viral@gmail.com">Contact Support</a>
+    </div>
+
+    <footer>
+      &copy; 2026 GreatClips ClipFarm. Contact: great.clips.viral@gmail.com
+    </footer>
+  </div>
+</body>
+</html>
